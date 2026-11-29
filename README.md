@@ -540,11 +540,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0547-number-of-provinces) |
 | [1020-number-of-enclaves](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/1020-number-of-enclaves) |
 | [1267-count-servers-that-communicate](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0547-number-of-provinces) |
+| [2076-process-restricted-friend-requests](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/2076-process-restricted-friend-requests) |
 ## Pigeonhole Principle
 |  |
 | ------- |
