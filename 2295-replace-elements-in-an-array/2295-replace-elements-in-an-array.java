@@ -5,8 +5,8 @@ class Solution {
             map.put(nums[i] , i);
         }
         for(int i = 0 ; i < op.length ; i++){
-            Integer temp = map.get(op[i][0]);
-            if(temp != null){
+            int temp = map.getOrDefault(op[i][0] , -1);
+            if(temp != -1){
                 nums[temp] = op[i][1];
                 map.remove(op[i][0]);
                 map.put(op[i][1] , temp);
