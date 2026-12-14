@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [1882-process-tasks-using-servers](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/1882-process-tasks-using-servers) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2104-sum-of-subarray-ranges](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/2104-sum-of-subarray-ranges) |
@@ -241,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -512,6 +514,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/1020-number-of-enclaves) |
 | [1267-count-servers-that-communicate](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/1267-count-servers-that-communicate) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Knapsack Problem
 |  |
