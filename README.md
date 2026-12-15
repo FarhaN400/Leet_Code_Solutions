@@ -1,4 +1,22 @@
-A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
+# 🧩 LeetCode Solutions · Farhan Akhtar
+
+My data structures and algorithms practice in Java. Browse by topic or open a problem folder to inspect the solution.
+
+[LeetCode profile](https://leetcode.com/u/imfarhan_/) · [Full topic index](#leetcode-topics)
+
+## Where to start
+
+| Practice goal | Topics |
+| --- | --- |
+| Find pairs and avoid repeated scans | [Arrays](#array) · [Hash tables](#hash-table) · [Two pointers](#two-pointers) |
+| Track the next larger or smaller element | [Stacks](#stack) · [Monotonic stacks](#monotonic-stack) |
+| Explore branches and paths | [Binary trees](#binary-tree) · [Depth-first search](#depth-first-search) · [Backtracking](#backtracking) |
+| Compare choices and reuse results | [Greedy](#greedy) · [Dynamic programming](#dynamic-programming) |
+
+Try [3Sum](./0015-3sum) and then [4Sum](./0018-4sum). What changes when you fix one more number? Where should you skip duplicates?
+
+The index below is maintained by [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0). A problem can appear under several topics.
+
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Array
