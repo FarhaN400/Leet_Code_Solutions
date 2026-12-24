@@ -319,6 +319,7 @@ The index below is maintained by [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0204-count-primes](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0342-power-of-four) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0507-perfect-number](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0507-perfect-number) |
@@ -762,4 +763,8 @@ The index below is maintained by [LeetHub v2](https://github.com/arunbhardwaj/Le
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/2301-match-substring-after-replacement) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
