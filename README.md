@@ -325,6 +325,7 @@ The index below is maintained by [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0507-perfect-number](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0877-stone-game) |
 | [1201-ugly-number-iii](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/1352-product-of-the-last-k-numbers) |
@@ -397,6 +398,7 @@ The index below is maintained by [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0268-missing-number](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0342-power-of-four](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0342-power-of-four) |
+| [0672-bulb-switcher-ii](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0672-bulb-switcher-ii) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Tree
@@ -440,6 +442,7 @@ The index below is maintained by [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0733-flood-fill) |
 | [1020-number-of-enclaves](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/1202-smallest-string-with-swaps) |
@@ -484,6 +487,7 @@ The index below is maintained by [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0322-coin-change](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0322-coin-change) |
 | [0542-01-matrix](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/1020-number-of-enclaves) |
