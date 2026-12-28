@@ -119,6 +119,7 @@ The index below is maintained by [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -656,6 +657,7 @@ The index below is maintained by [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2256-minimum-average-difference](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/3364-minimum-positive-sum-subarray) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Bidirectional Search
 |  |
 | ------- |
