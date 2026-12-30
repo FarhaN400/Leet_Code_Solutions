@@ -92,6 +92,7 @@ The index below is maintained by [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [1882-process-tasks-using-servers](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/1882-process-tasks-using-servers) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/2097-valid-arrangement-of-pairs) |
@@ -134,6 +135,7 @@ The index below is maintained by [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [1048-longest-string-chain](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/1048-longest-string-chain) |
 | [1202-smallest-string-with-swaps](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/1357-apply-discount-every-n-orders) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/2301-match-substring-after-replacement) |
@@ -197,6 +199,7 @@ The index below is maintained by [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1844-replace-all-digits-with-characters](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -715,6 +718,7 @@ The index below is maintained by [LeetHub v2](https://github.com/arunbhardwaj/Le
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0451-sort-characters-by-frequency) |
 | [1267-count-servers-that-communicate](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/1267-count-servers-that-communicate) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Manacher
 |  |
