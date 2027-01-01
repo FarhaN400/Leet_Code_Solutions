@@ -523,6 +523,7 @@ The index below is maintained by [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0230-kth-smallest-element-in-a-bst](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0268-missing-number](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0450-delete-node-in-a-bst](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0450-delete-node-in-a-bst) |
@@ -781,4 +782,8 @@ The index below is maintained by [LeetHub v2](https://github.com/arunbhardwaj/Le
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/FarhaN400/Leet_Code_Solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
